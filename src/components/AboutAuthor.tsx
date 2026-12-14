@@ -1,12 +1,5 @@
 import { Link } from "react-router-dom";
-
-// Drop a photo named Prithwijit.jpg (or .jpeg/.png/.webp) into src/assets and it
-// appears here by itself. Until then the frame shows a monogram.
-const photos = import.meta.glob<string>("../assets/Prithwijit.{jpg,jpeg,png,webp}", {
-  eager: true,
-  import: "default",
-});
-const photo: string | undefined = Object.values(photos)[0];
+import photo from "@/assets/Prithwijit.jpg";
 
 const linkClass =
   "text-foreground underline decoration-primary/40 decoration-2 underline-offset-4 transition-colors hover:text-primary hover:decoration-primary";
@@ -19,22 +12,15 @@ const AboutAuthor = () => (
   >
     <div className="grid items-center gap-10 border-t border-border pt-16 md:grid-cols-12 md:gap-14">
       <figure className="mx-auto w-60 -rotate-3 bg-[hsl(36_40%_98%)] p-3 pb-4 shadow-lg ring-1 ring-black/5 transition-transform duration-500 hover:rotate-0 motion-reduce:transition-none md:col-span-4 md:w-72">
-        <div className="flex aspect-square items-center justify-center overflow-hidden bg-[hsl(30_20%_86%)]">
-          {photo ? (
-            <img
-              src={photo}
-              alt="Prithwijit"
-              loading="lazy"
-              className="h-full w-full object-cover sepia-[.15]"
-            />
-          ) : (
-            <span
-              aria-hidden="true"
-              className="select-none font-heading text-[9rem] font-bold italic leading-none text-primary opacity-50"
-            >
-              P
-            </span>
-          )}
+        <div className="aspect-square overflow-hidden bg-[hsl(30_20%_86%)]">
+          <img
+            src={photo}
+            alt="Prithwijit in sunglasses and a leather jacket, looking out over misty hills"
+            loading="lazy"
+            width={670}
+            height={670}
+            className="h-full w-full object-cover sepia-[.15]"
+          />
         </div>
         <figcaption className="pt-3 text-center font-hand text-sm text-[hsl(20_10%_25%)]">
           probably lost, definitely hungry
