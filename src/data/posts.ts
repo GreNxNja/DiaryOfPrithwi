@@ -249,7 +249,7 @@ And you will return. Everyone does.`,
 
   At that distance, it’s almost unreal. Minimal. Isolated. Like the world around it has been intentionally erased.
 
-  Walking toward it was a different story—literally. The stone pathway was scorching. Mid-October sun, no mercy. I was half-walking, half-hopping just to keep moving. It was only when I reached the marble platform that things settled down. The temperature dropped slightly, shadows helped, and the white marble underfoot felt almost relieving.
+  Walking toward it was a different story—literally. The stone pathway was scorching. Mid-April sun, no mercy. I was half-walking, half-hopping just to keep moving. It was only when I reached the marble platform that things settled down. The temperature dropped slightly, shadows helped, and the white marble underfoot felt almost relieving.
 
   That contrast—burning stone to cool marble—sticks with you.
 

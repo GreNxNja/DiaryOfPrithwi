@@ -5,12 +5,12 @@ export interface CurrentlyItem {
 }
 
 // The "Currently" strip on the home page. Edit freely: an item with an empty
-// value stays hidden, so "Reading" and "Listening to" appear once filled in.
+// value stays hidden.
 export const currentlyUpdated = "Dec 2026";
 
 export const currently: CurrentlyItem[] = [
-  { label: "Reading", value: "" },
-  { label: "Listening to", value: "" },
+  { label: "Reading", value: "People, not books" },
+  { label: "Listening to", value: "Humraah by Sachet Tandon" },
   { label: "Craving", value: "Biriyani and chaap, again" },
   {
     label: "Planning",
