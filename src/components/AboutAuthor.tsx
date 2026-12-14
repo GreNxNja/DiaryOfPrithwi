@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import Polaroid from "@/components/Polaroid";
 import photo from "@/assets/Prithwijit.jpg";
 
 const linkClass =
@@ -11,21 +12,14 @@ const AboutAuthor = () => (
     className="container scroll-mt-20 pt-4"
   >
     <div className="grid items-center gap-10 border-t border-border pt-16 md:grid-cols-12 md:gap-14">
-      <figure className="mx-auto w-60 -rotate-3 bg-[hsl(36_40%_98%)] p-3 pb-4 shadow-lg ring-1 ring-black/5 transition-transform duration-500 hover:rotate-0 motion-reduce:transition-none md:col-span-4 md:w-72">
-        <div className="aspect-square overflow-hidden bg-[hsl(30_20%_86%)]">
-          <img
-            src={photo}
-            alt="Prithwijit in sunglasses and a leather jacket, looking out over misty hills"
-            loading="lazy"
-            width={670}
-            height={670}
-            className="h-full w-full object-cover sepia-[.15]"
-          />
-        </div>
-        <figcaption className="pt-3 text-center font-hand text-sm text-[hsl(20_10%_25%)]">
-          probably lost, definitely hungry
-        </figcaption>
-      </figure>
+      <Polaroid
+        src={photo}
+        alt="Prithwijit in sunglasses and a leather jacket, looking out over misty hills"
+        caption="probably lost, definitely hungry"
+        width={670}
+        height={670}
+        className="mx-auto w-60 -rotate-3 md:col-span-4 md:w-72"
+      />
 
       <div className="md:col-span-8">
         <span className="mb-1 block font-body text-xs font-semibold uppercase tracking-[0.24em] text-primary">

@@ -6,6 +6,7 @@ import BlogHeader from "@/components/BlogHeader";
 import BlogFooter from "@/components/BlogFooter";
 import LocationMap from "@/components/LocationMap";
 import ReadingProgress from "@/components/ReadingProgress";
+import Polaroid from "@/components/Polaroid";
 import PostStamp from "@/components/PostStamp";
 import TripScorecard from "@/components/TripScorecard";
 
@@ -117,6 +118,7 @@ const BlogPost = () => {
             >
               {post.content.split("\n\n").map((paragraph, i) => {
                 const note = post.marginNotes?.find((n) => paragraph.includes(n.on));
+                const photo = post.photos?.find((p) => paragraph.includes(p.after));
 
                 return (
                   <div key={i} className="relative mb-6">
@@ -130,6 +132,17 @@ const BlogPost = () => {
                       >
                         {note.text}
                       </p>
+                    )}
+                    {photo && (
+                      <Polaroid
+                        src={photo.src}
+                        alt={photo.alt}
+                        caption={photo.caption}
+                        width={photo.width}
+                        height={photo.height}
+                        taped
+                        className="mx-auto my-12 w-64 rotate-2 sm:w-72"
+                      />
                     )}
                   </div>
                 );

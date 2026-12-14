@@ -8,6 +8,7 @@ import adikailash from "@/assets/AdiKailash.jpg";
 import robotnature from "@/assets/RobotNature.jpg";
 import gurdum from "@/assets/Gurdum.jpeg";
 import bolpur from "@/assets/Bolpur.jpg";
+import bolpurPuja from "@/assets/BolpurPuja.jpg";
 
 export interface BlogPostLocation {
   name: string;
@@ -19,6 +20,15 @@ export interface BlogPostLocation {
 export interface MarginNote {
   on: string; // a few words copied from the paragraph the note sits beside
   text: string;
+}
+
+export interface PostPhoto {
+  after: string; // a few words copied from the paragraph the photo follows
+  src: string;
+  alt: string;
+  caption: string;
+  width: number;
+  height: number;
 }
 
 export interface ScorecardRow {
@@ -40,6 +50,7 @@ export interface BlogPost {
   imageCredit?: { text: string; url: string };
   stamp?: { place: string; date?: string }; // date defaults to the month the post went up
   marginNotes?: MarginNote[];
+  photos?: PostPhoto[];
   scorecard?: ScorecardRow[];
 }
 
@@ -395,6 +406,16 @@ And you will return. Everyone does.`,
     ],
     authorNote: "— written with full respect for noodles at any temperature.",
     stamp: { place: "Bolpur" },
+    photos: [
+      {
+        after: "Like giving puja to Maa Kankali and Bholenath",
+        src: bolpurPuja,
+        alt: "A woman in a red salwar kameez sitting on sunlit marble steps, shading her eyes and smiling, with a puja basket on her lap",
+        caption: "puja basket, ready",
+        width: 520,
+        height: 650,
+      },
+    ],
     marginNotes: [
       { on: "practically a crime", text: "no, I will not be taking questions" },
       { on: "The noodles were supposed to be hot", text: "“hot” noodles" },

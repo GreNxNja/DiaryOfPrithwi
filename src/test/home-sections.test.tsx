@@ -31,14 +31,18 @@ describe("WanderedMap", () => {
   });
 });
 
-describe("margin notes", () => {
+describe("margin notes and photos", () => {
   it("each sit beside exactly one paragraph of their post", () => {
     for (const post of allPosts) {
       const paragraphs = post.content.split("\n\n");
-      for (const note of post.marginNotes ?? []) {
+      const anchors = [
+        ...(post.marginNotes ?? []).map((n) => n.on),
+        ...(post.photos ?? []).map((p) => p.after),
+      ];
+      for (const anchor of anchors) {
         expect(
-          paragraphs.filter((p) => p.includes(note.on)),
-          `${post.slug}: "${note.on}"`
+          paragraphs.filter((p) => p.includes(anchor)),
+          `${post.slug}: "${anchor}"`
         ).toHaveLength(1);
       }
     }
