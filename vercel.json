@@ -1,5 +1,15 @@
 {
+  "redirects": [
+    {
+      "source": "/post/teesta-rafting-seven-captains-and-one-torn-pair-of-pants",
+      "destination": "/post/teesta-rafting-six-captains-and-one-torn-pair-of-pants",
+      "permanent": true
+    }
+  ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }

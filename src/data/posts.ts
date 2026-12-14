@@ -392,12 +392,12 @@ And you will return. Everyone does.`,
   Om Namah Shivaya.`,
   },
   {
-    slug: "teesta-rafting-seven-captains-and-one-torn-pair-of-pants",
+    slug: "teesta-rafting-six-captains-and-one-torn-pair-of-pants",
     image: teesta,
     category: "Nature",
-    title: "Teesta: Seven Captains and One Torn Pair of Pants",
+    title: "Teesta: Six Captains and One Torn Pair of Pants",
     excerpt:
-      "The trip was over, the train was at night, and we had a few empty hours to kill. So seven of us, none of whom had ever been rafting, bargained our way onto the Teesta. I came back soaked, happy, and badly ventilated.",
+      "The trip was over, the train was at night, and we had a few empty hours to kill. So six of us, none of whom had ever been rafting, bargained our way onto the Teesta. I came back soaked, happy, and badly ventilated.",
     date: "Dec 14, 2026",
     readTime: "6 min read",
     locations: [{ name: "Teesta River, Sikkim border", lat: 27.0901, lng: 88.4577 }],
@@ -413,7 +413,7 @@ And you will return. Everyone does.`,
         height: 990,
       },
       {
-        after: "as far as I could tell, seven captains",
+        after: "as far as I could tell, six captains",
         src: teestaRaft,
         alt: "Friends in life jackets laughing and posing on a blue raft in the Teesta, with the raft master in yellow rowing at the back",
         caption: "the one in yellow knew what he was doing",
@@ -432,14 +432,14 @@ And you will return. Everyone does.`,
     marginNotes: [
       { on: "lost it completely", text: "(I know. I know.)" },
       { on: "you would never have guessed it", text: "our finest hour, honestly" },
-      { on: "as far as I could tell, seven captains", text: "who was steering?" },
+      { on: "as far as I could tell, six captains", text: "who was steering?" },
       { on: "My god, it was cold", text: "TOES." },
       { on: "My pants, however, did not make it", text: "rest in peace" },
     ],
     scorecard: [
       { label: "Plans made", score: "0" },
       { label: "Price", score: "9,000 down to 6,000" },
-      { label: "Captains", score: "7" },
+      { label: "Captains", score: "6" },
       { label: "Water", score: "toe-curling" },
       { label: "Raft master", score: "undefeated" },
       { label: "Pants", score: "did not survive" },
@@ -450,13 +450,13 @@ And you will return. Everyone does.`,
 
   Nobody had planned it. Rafting was not on a single person’s list. I like to think it was God’s plan, and we just happened to be free.
 
-  My ears were the first to object. They were popping so hard from the altitude that I thought my eardrums were going to leave without me. Not that anyone would have noticed. Sangram, Subham, me, everyone was hyped up, and Souvick was absolutely buzzing.
+  My ears were the first to object. They were popping so hard from the altitude that I thought my eardrums were going to leave without me. Not that anyone would have noticed. Sangram, Subham, me, everyone was hyped up, and Souvik was absolutely buzzing.
 
-  Then two Ninja 500s went cruising down the road, and Souvick and Sagnik lost it completely. I asked them what was so great about it. They said it might be common for me, but for them it was absolutely new. And that shut me up, in a good way. I am the same person who saw one Triumph Tiger in the fog in 2019 and never recovered. I had no right to ask that question.
+  Then two Ninja 500s went cruising down the road, and Souvik and Sagnik lost it completely. I asked them what was so great about it. They said it might be common for me, but for them it was absolutely new. And that shut me up, in a good way. I am the same person who saw one Triumph Tiger in the fog in 2019 and never recovered. I had no right to ask that question.
 
   Then came the most intense part of the day, which was not the river. It was the bargaining.
 
-  The price started at 9,000 for the seven of us. Then it was 8,000. Then it was 6,000. Not one of us had ever been rafting before, but you would never have guessed it from the way we negotiated.
+  The price started at 9,000 for the six of us. Then it was 8,000. Then it was 6,000. Not one of us had ever been rafting before, but you would never have guessed it from the way we negotiated.
 
   With that battle won, we got back in the cars and drove upstream to where we would start. And there, for a moment, everything went quiet. The Teesta was right in front of us, with Sikkim on the other side. It was so peaceful that you could almost forget we had come there to jump on it and scream.
 
@@ -464,13 +464,13 @@ And you will return. Everyone does.`,
 
   And then we were on the water, and it was completely unreal.
 
-  There were seven of us on that raft and, as far as I could tell, seven captains. Everyone was laughing. Everyone was shouting. We had also arranged for a photographer to shoot us from vantage points along the way, so in between the laughing and the shouting, everyone was posing. Our raft master, the only real captain on board, had us switch positions so that everybody got their turn to enjoy it. I loved that.
+  There were six of us on that raft and, as far as I could tell, six captains. Everyone was laughing. Everyone was shouting. We had also arranged for a photographer to shoot us from vantage points along the way, so in between the laughing and the shouting, everyone was posing. Our raft master, the only real captain on board, had us switch positions so that everybody got their turn to enjoy it. I loved that.
 
   The Teesta does not have just one mood. In some places it was violent, and in some places it was so calm you could finally look around and take in the view. You had to be on your toes the whole time. The waves were real, the depth was real, and somewhere in the middle of it I realised I was not thinking about anything else at all.
 
   Then, on the last stretch, the raft master asked if anyone wanted to take a dip in the river.
 
-  Seven captains, and suddenly nobody was in charge.
+  Six captains, and suddenly nobody was in charge.
 
   So I went first. No plan, completely random. How many times in your life does somebody offer you the Teesta? I took one lunge and I was in.
 
