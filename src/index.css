@@ -192,3 +192,23 @@
     font-family: var(--font-heading);
   }
 }
+
+/* Doodles in the "Currently" strip */
+@media (prefers-reduced-motion: no-preference) {
+  .doodle-beat {
+    transform-box: fill-box;
+    transform-origin: bottom;
+    animation: doodle-beat 1.3s ease-in-out infinite alternate;
+  }
+  .doodle-steam {
+    animation: doodle-steam 2.8s ease-in-out infinite;
+  }
+}
+@keyframes doodle-beat {
+  from { transform: scaleY(0.4); }
+  to { transform: scaleY(1.15); }
+}
+@keyframes doodle-steam {
+  0%, 100% { opacity: 0.35; transform: translateY(1px); }
+  50% { opacity: 1; transform: translateY(-1px); }
+}

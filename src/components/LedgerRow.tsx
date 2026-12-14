@@ -44,7 +44,7 @@ const LedgerRow = ({ post, entryNumber, index }: LedgerRowProps) => {
             </span>
             {coords && <Coordinates value={coords} />}
           </div>
-          <h3 className="line-clamp-2 font-heading text-lg font-semibold leading-tight text-foreground transition-colors group-hover:text-primary md:text-xl">
+          <h3 className="font-heading text-base font-semibold leading-tight text-foreground transition-colors group-hover:text-primary sm:line-clamp-2 sm:text-lg md:text-xl">
             {post.title}
           </h3>
           <span className="mt-1.5 block font-body text-xs text-muted-foreground">

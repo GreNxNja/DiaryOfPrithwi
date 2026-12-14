@@ -92,7 +92,7 @@ const BlogHero = () => {
             <Typewriter
               segments={[
                 {
-                  text: "Travel, tech, and culture — written between trains, temples, and questionable WiFi. No listicles, no SEO bait, just things worth slowing down for.",
+                  text: "Foggy roads, cold noodles, one torn pair of pants, and the people who made every trip worth writing down. Pull up a chair, I’ll tell you about it.",
                 },
               ]}
               speed={12}
