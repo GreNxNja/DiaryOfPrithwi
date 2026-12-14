@@ -7,6 +7,7 @@ import taj from "@/assets/Taj.jpg";
 import adikailash from "@/assets/AdiKailash.jpg";
 import robotnature from "@/assets/RobotNature.jpg";
 import gurdum from "@/assets/Gurdum.jpeg";
+import bolpur from "@/assets/Bolpur.jpg";
 
 export interface BlogPostLocation {
   name: string;
@@ -25,6 +26,7 @@ export interface BlogPost {
   content: string;
   locations?: BlogPostLocation[];
   authorNote?: string;
+  imageCredit?: { text: string; url: string };
 }
 
 export const posts: BlogPost[] = [
@@ -306,6 +308,60 @@ And you will return. Everyone does.`,
   I’ll see you soon, Adi Kailash. I’ll see you soon, Tungnath.
 
   Om Namah Shivaya.`,
+  },
+  {
+    slug: "bolpur-shantiniketan-cold-noodles-and-a-full-heart",
+    image: bolpur, // Wikimedia photo, not from the trip. If you swap in your own, delete imageCredit below.
+    imageCredit: {
+      text: "Sonajhuri Forest, Bolpur. Photo: Arky1993, CC BY-SA 4.0 (resized)",
+      url: "https://commons.wikimedia.org/wiki/File:Sonajhuri_Forest_in_Bolpur,_Birbhum_district_of_West_Bengal_WLB_DSC_5700.jpg",
+    },
+    category: "Travel",
+    title: "Bolpur: Cold Noodles and a Full Heart",
+    excerpt:
+      "No mountains, no grand revelation. Just Samrity and me in Bolpur: slow walks through Visva-Bharati, random food stalls, a toto ride through the khali khets, cold noodles, and the kind of happiness that doesn't need a big story.",
+    date: "Dec 14, 2026",
+    readTime: "6 min read",
+    locations: [
+      { name: "Visva-Bharati, Shantiniketan", lat: 23.6808, lng: 87.6801 },
+      { name: "Kankalitala Temple, Bolpur", lat: 23.7147, lng: 87.7228 },
+    ],
+    authorNote: "— written with full respect for noodles at any temperature.",
+    content: `Not every trip needs a grand story. Some are just a handful of small moments that sit with you quietly and refuse to leave. Bolpur was that kind of trip, and I have been carrying it around like something warm in my pocket ever since.
+
+  I went with Samrity. I could end the post right there, honestly, because that is the whole reason it was what it was. We walked, we ate, we danced, and we took a toto through some empty fields. On paper it is nothing. With her, it was everything I needed.
+
+  Let me start with the walks.
+
+  We wandered through the Visva-Bharati campus, and we loved every bit of it. This is Tagore’s Shantiniketan, a place known for holding its classes under the trees, and something about it takes the hurry out of your feet. You stop walking to get somewhere. You just walk. And when the right person is walking next to you, you start hoping the path is longer than it looks.
+
+  The rest of it was spontaneous. The good kind, where the idea and the leaving happen at almost the same time. I love that about us. Neither of us needs much convincing. And then there were the food stalls, which we chose with no system at all. If it was there and we were there, that was reason enough.
+
+  Which brings me to the fuchka.
+
+  I should confess something that is practically a crime in West Bengal: I am not a fan of fuchka. Samrity, on the other hand, found it absolutely banging. I was not converted. But I did learn that I can be completely indifferent to a food and still be very, very happy standing next to it, as long as she is the one eating.
+
+  Then, the noodles.
+
+  The noodles were supposed to be hot. I want that on record. But the two of us share one adventure bug between our two brains, and it does not care about things like food temperature. By the time we actually got to them, our hot noodles were cold noodles. We ate them anyway. I have had plenty of hot meals I don’t remember at all. I will remember those cold noodles for a very long time.
+
+  Somewhere in all of this, we danced too. Danced our souls out. I won’t try to describe it, because dancing never survives being written down, and because some things I would like to keep just for the two of us.
+
+  But if you ask me what I really brought home from Bolpur, it is the small details. The little things I caught her enjoying.
+
+  Like giving puja to Maa Kankali and Bholenath. Kankalitala sits a little outside Bolpur, and it is one of the Shakti Peeths, so people have been bringing their prayers there for a very long time. If you have read anything else on this blog, you know Bholenath has a way of turning up in my travels. I have stood before him with a lot of questions over the years. This time I was mostly just looking at her, and I did not have any questions at all. Only thank you.
+
+  And the toto ride. A toto is not a fast thing, and it does not pretend to be. It took us through the khali khets, empty fields lying open around us, with nothing in particular to look at and nowhere in particular to be. It was just peaceful. I have chased that feeling up a lot of mountains. Turns out it was also available in the back of a toto, in the seat next to hers.
+
+  Of course, I cannot end this without the biriyani and chaap.
+
+  We shared it, in the sense that Samrity ate until she was full, and then I ate everything that was left. I would like to call it teamwork. It was mostly me. But this is how we work: she takes care of the fuchka, I take care of the leftovers, and nothing goes to waste. I think that is a pretty solid system.
+
+  I kept looking for a big line to close this with, and there isn’t one. Nothing grand happened in Bolpur. The noodles went cold, the fuchka won over exactly one of us, the biriyani did not stand a chance, and we enjoyed it all to our best.
+
+  It was quiet. It was simple. And it filled me up in a place that even the biriyani could not reach.
+
+  I have written about temples and mountains that made me feel at peace. This time it was a person. Bolpur was just kind enough to be the place.`,
   },
 ];
 

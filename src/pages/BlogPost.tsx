@@ -72,6 +72,16 @@ const BlogPost = () => {
                   height={1000}
                 />
               </div>
+              {post.imageCredit && (
+                <a
+                  href={post.imageCredit.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="-mt-4 mb-6 block font-body text-xs text-muted-foreground hover:text-foreground transition-colors"
+                >
+                  {post.imageCredit.text}
+                </a>
+              )}
               {post.locations && <LocationMap locations={post.locations} />}
             </div>
           </motion.div>
