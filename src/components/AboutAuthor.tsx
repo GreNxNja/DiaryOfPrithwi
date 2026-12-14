@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import Polaroid from "@/components/Polaroid";
+import Signature from "@/components/Signature";
 import photo from "@/assets/Prithwijit.jpg";
 
 const linkClass =
@@ -57,9 +58,7 @@ const AboutAuthor = () => (
             . I have heard the arguments. My position is final.
           </p>
         </div>
-        <p className="mt-8 inline-block -rotate-2 font-hand text-3xl text-primary">
-          Prithwijit
-        </p>
+        <Signature className="mt-6" />
       </div>
     </div>
   </section>

@@ -21,6 +21,7 @@ export default {
         heading: ["var(--font-heading)"],
         body: ["var(--font-body)"],
         hand: ["var(--font-hand)"],
+        signature: ["var(--font-signature)"],
       },
       colors: {
         border: "hsl(var(--border))",
