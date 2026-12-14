@@ -6,6 +6,8 @@ import BlogHeader from "@/components/BlogHeader";
 import BlogFooter from "@/components/BlogFooter";
 import LocationMap from "@/components/LocationMap";
 import ReadingProgress from "@/components/ReadingProgress";
+import PostStamp from "@/components/PostStamp";
+import TripScorecard from "@/components/TripScorecard";
 
 const fallbackAuthorNotes = [
   "— written somewhere with bad signal.",
@@ -63,14 +65,17 @@ const BlogPost = () => {
             className="md:w-1/3 md:shrink-0"
           >
             <div className="md:sticky md:top-20">
-              <div className="aspect-[4/5] rounded-lg overflow-hidden mb-6">
-                <img
-                  src={post.image}
-                  alt={post.title}
-                  className="w-full h-full object-cover"
-                  width={800}
-                  height={1000}
-                />
+              <div className="relative mb-6">
+                <div className="aspect-[4/5] rounded-lg overflow-hidden">
+                  <img
+                    src={post.image}
+                    alt={post.title}
+                    className="w-full h-full object-cover"
+                    width={800}
+                    height={1000}
+                  />
+                </div>
+                <PostStamp post={post} className="absolute -top-4 right-3 rotate-6" />
               </div>
               {post.imageCredit && (
                 <a
@@ -107,17 +112,31 @@ const BlogPost = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              className="prose-blog"
+              // On wide screens the text leaves a real margin for the notes to sit in.
+              className={`prose-blog ${post.marginNotes ? "xl:pr-56" : ""}`}
             >
-              {post.content.split("\n\n").map((paragraph, i) => (
-                <p
-                  key={i}
-                  className="font-body text-lg leading-[1.8] text-foreground/85 mb-6"
-                >
-                  {paragraph}
-                </p>
-              ))}
+              {post.content.split("\n\n").map((paragraph, i) => {
+                const note = post.marginNotes?.find((n) => paragraph.includes(n.on));
+
+                return (
+                  <div key={i} className="relative mb-6">
+                    <p className="font-body text-lg leading-[1.8] text-foreground/85">
+                      {paragraph}
+                    </p>
+                    {note && (
+                      <p
+                        role="note"
+                        className="ml-auto mt-2 w-fit max-w-[16rem] -rotate-2 text-right font-hand text-sm leading-7 text-primary xl:absolute xl:left-full xl:top-0 xl:ml-8 xl:mt-0 xl:w-44 xl:text-left"
+                      >
+                        {note.text}
+                      </p>
+                    )}
+                  </div>
+                );
+              })}
             </motion.div>
+
+            {post.scorecard && <TripScorecard rows={post.scorecard} />}
 
             <p className="font-body text-sm text-muted-foreground italic mt-2">
               {authorNote}

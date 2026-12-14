@@ -20,6 +20,7 @@ export default {
       fontFamily: {
         heading: ["var(--font-heading)"],
         body: ["var(--font-body)"],
+        hand: ["var(--font-hand)"],
       },
       colors: {
         border: "hsl(var(--border))",

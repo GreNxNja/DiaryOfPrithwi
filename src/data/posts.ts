@@ -13,6 +13,17 @@ export interface BlogPostLocation {
   name: string;
   lat: number;
   lng: number;
+  planned?: boolean; // not visited yet: shown as a dashed pin on the home page map
+}
+
+export interface MarginNote {
+  on: string; // a few words copied from the paragraph the note sits beside
+  text: string;
+}
+
+export interface ScorecardRow {
+  label: string;
+  score: string;
 }
 
 export interface BlogPost {
@@ -27,6 +38,9 @@ export interface BlogPost {
   locations?: BlogPostLocation[];
   authorNote?: string;
   imageCredit?: { text: string; url: string };
+  stamp?: { place: string; date?: string }; // date defaults to the month the post went up
+  marginNotes?: MarginNote[];
+  scorecard?: ScorecardRow[];
 }
 
 export const posts: BlogPost[] = [
@@ -41,6 +55,15 @@ export const posts: BlogPost[] = [
     readTime: "7 min read",
     locations: [{ name: "Kashi Vishwanath, Varanasi", lat: 25.3109, lng: 83.0107 }],
     authorNote: "— written with wet shoes, somewhere on the ghats.",
+    stamp: { place: "Varanasi" },
+    marginNotes: [
+      { on: "It is simple — dal, rice, a sabzi", text: "simple food. still thinking about it." },
+    ],
+    scorecard: [
+      { label: "Lanes", score: "two people wide, sideways" },
+      { label: "Bhog", score: "impossible to copy at home" },
+      { label: "Coming back", score: "inevitable" },
+    ],
     content: `There are places on this earth that don't just move you — they unmake you, quietly, and put you back together differently. Varanasi is one of them. Kashi Vishwanath is its beating heart.
 
 The city hits you before you even arrive. Somewhere on the approach — whether by train, by road, or by boat on the Ganga — the air changes. It becomes heavier, thicker, laced with the smell of incense and marigold and river clay. There's a feeling that something is asking you to slow down, not as a suggestion but as a quiet command. You lower your voice without knowing why.
@@ -78,6 +101,16 @@ And you will return. Everyone does.`,
     readTime: "8 min read",
     locations: [{ name: "Golden Temple, Amritsar", lat: 31.62, lng: 74.8765 }],
     authorNote: "— written still tasting the malai lassi.",
+    stamp: { place: "Amritsar" },
+    marginNotes: [
+      { on: "going back for seconds", text: "(and sometimes thirds)" },
+      { on: "a full meal in a glass", text: "drink it? you scoop it." },
+    ],
+    scorecard: [
+      { label: "Scarf", score: "tied awkwardly" },
+      { label: "Kada prasad", score: "seconds, sometimes thirds" },
+      { label: "Malai lassi", score: "technically a meal" },
+    ],
     content: `There are cities that impress you. And then there’s Amritsar — a place where you feel royalty the moment you step in.
 
   Punjab’s spirit hits you instantly. The air feels cleaner, the roads wider and better maintained, the architecture grand yet graceful, and the culture so vibrant that you don’t just observe it — you want to dive in and become part of it. The people carry themselves with a natural pride and warmth. Even the women have a graceful confidence that adds to the charm of the city. There’s an unmistakable regal energy in Amritsar that makes you sit up straighter and smile wider.
@@ -128,6 +161,16 @@ And you will return. Everyone does.`,
     readTime: "6 min read",
     locations: [{ name: "Lotus Temple, Delhi", lat: 28.5535, lng: 77.2588 }],
     authorNote: "— written at 4 a.m., still slightly chaotic.",
+    stamp: { place: "Delhi" },
+    marginNotes: [
+      { on: "finding a public washroom", text: "the real first attraction" },
+      { on: "It turned out to be almost an hour", text: "lost track. happily." },
+    ],
+    scorecard: [
+      { label: "Sleep", score: "none" },
+      { label: "Washroom queue", score: "very long" },
+      { label: "Silence", score: "almost one full hour" },
+    ],
     content: `The 4th of April didn’t start like a peaceful travel day. It started at 4 a.m. in complete chaos.
 
   We had just arrived in Delhi as part of our North India bus tour, and the bus terminus was already alive — crowded, noisy, and slightly overwhelming. At that hour, one thing became very clear very quickly: finding a public washroom was going to be a task. A long queue had already formed, and there wasn’t much choice but to wait it out.
@@ -175,6 +218,17 @@ And you will return. Everyone does.`,
     readTime: "7 min read",
     locations: [{ name: "Taj Mahal, Agra", lat: 27.1751, lng: 78.0421 }],
     authorNote: "— written somewhat less cynical than I arrived.",
+    stamp: { place: "Agra" },
+    marginNotes: [
+      { on: "half-walking, half-hopping", text: "hot. hot. hot. hot." },
+      { on: "we had been scammed", text: "(we had not)" },
+    ],
+    scorecard: [
+      { label: "Expectations", score: "zero" },
+      { label: "Feet", score: "lightly toasted" },
+      { label: "Photographer", score: "lost, then found" },
+      { label: "The Taj", score: "quietly wins" },
+    ],
     content: `If Taj Mahal had a reputation to live up to, I wasn’t buying into it—at least not at first.
 
   Coming straight from Delhi, I was already overstimulated. Too much travel, too many places, too many “must-see” spots. The Taj, for me, was just another checkbox. Overhyped, over-photographed, over-discussed. I was curious, sure—but not excited.
@@ -237,6 +291,15 @@ And you will return. Everyone does.`,
     readTime: "8 min read",
     locations: [{ name: "Dehradun, Uttarakhand", lat: 30.3165, lng: 78.0322 }],
     authorNote: "— written years later, still thinking about that Tiger.",
+    stamp: { place: "Dehradun", date: "2019" },
+    marginNotes: [
+      { on: "one bike stood out instantly", text: "this one. this is the one." },
+    ],
+    scorecard: [
+      { label: "Visibility", score: "a few metres" },
+      { label: "Prasad", score: "warm" },
+      { label: "Dreams born", score: "1" },
+    ],
     content: `In 2019, I went to Dehradun for what I thought would be an ordinary trip. I came back carrying a dream that still rides with me.
 
   The city welcomed me with that special Himalayan foothills air — crisp, slightly sweet with pine, and carrying the promise of mountains just beyond the horizon. But it wasn’t the city itself that shifted something in me. It was the road that climbs out of it.
@@ -273,10 +336,14 @@ And you will return. Everyone does.`,
     date: "Jun 15, 2026",
     readTime: "9 min read",
     locations: [
-      { name: "Adi Kailash, Uttarakhand", lat: 30.2333, lng: 80.65 },
-      { name: "Tungnath, Uttarakhand", lat: 30.4869, lng: 79.2167 },
+      { name: "Adi Kailash, Uttarakhand", lat: 30.2333, lng: 80.65, planned: true },
+      { name: "Tungnath, Uttarakhand", lat: 30.4869, lng: 79.2167, planned: true },
     ],
     authorNote: "— written with legs that haven't forgiven me yet.",
+    stamp: { place: "Adi Kailash", date: "Someday" },
+    marginNotes: [
+      { on: "This isn’t just another checkbox", text: "still calling" },
+    ],
     content: `There are callings that arrive like thunder. And then there is Shiva’s call — quiet, persistent, returning after years of silence, astonishing you every single time it surfaces.
 
   Recently, that familiar pull has grown stronger. After all these years of travel, of chasing mountains, temples, and inner stillness, the call to Adi Kailash and Tungnath has returned. It doesn’t shout. It doesn’t create restless excitement. It simply sits in the chest like a deep, steady flame — warm, certain, and impossible to ignore.
@@ -327,6 +394,18 @@ And you will return. Everyone does.`,
       { name: "Kankalitala Temple, Bolpur", lat: 23.7147, lng: 87.7228 },
     ],
     authorNote: "— written with full respect for noodles at any temperature.",
+    stamp: { place: "Bolpur" },
+    marginNotes: [
+      { on: "practically a crime", text: "no, I will not be taking questions" },
+      { on: "The noodles were supposed to be hot", text: "“hot” noodles" },
+      { on: "Turns out it was also available", text: "best seat in Bolpur" },
+      { on: "I would like to call it teamwork", text: "zero regrets" },
+    ],
+    scorecard: [
+      { label: "Noodles", score: "cold" },
+      { label: "Fuchka", score: "1 convert out of 2" },
+      { label: "Biriyani", score: "no survivors" },
+    ],
     content: `Not every trip needs a grand story. Some are just a handful of small moments that sit with you quietly and refuse to leave. Bolpur was that kind of trip, and I have been carrying it around like something warm in my pocket ever since.
 
   I went with Samrity. I could end the post right there, honestly, because that is the whole reason it was what it was. We walked, we ate, we danced, and we took a toto through some empty fields. On paper it is nothing. With her, it was everything I needed.
@@ -551,8 +630,18 @@ export const culturePosts: BlogPost[] = [
       "Day one of our Darjeeling trip, and Gurdum was already teaching us something. A breathless climb up a building stacked impossibly onto a mountain, and two strangers who came down those stairs to help us — and never let us forget what real kindness looks like.",
     date: "Jun 19, 2026",
     readTime: "6 min read",
-    locations: [{ name: "Gurdum, West Sikkim", lat: 27.405, lng: 88.213 }],
+    locations: [{ name: "Gurdum, Darjeeling", lat: 27.1215, lng: 88.0567 }],
     authorNote: "— written still out of breath from those stairs.",
+    stamp: { place: "Gurdum" },
+    marginNotes: [
+      { on: "my breath started giving out", text: "so. many. stairs." },
+      { on: "every so often, parting for two or three minutes", text: "worth every stair" },
+    ],
+    scorecard: [
+      { label: "Storeys", score: "13, maybe 14" },
+      { label: "Breath", score: "lost on the stairs" },
+      { label: "Kindness", score: "beyond measure" },
+    ],
     content: `Some places teach you geography. Gurdum taught me arithmetic — the kind where people who have almost nothing somehow keep giving you more than you can carry.
 
   Gurdum was the first place we stayed on our Darjeeling trip — day one — and it set the tone for everything that came after. The building itself was something else. It must have been thirteen or fourteen storeys tall, built straight into the slope of the mountain, and to get to where we were staying we had to climb a long stretch of steep stairs. Somewhere partway up, my breath started giving out on me. I was genuinely struggling, stopping every few steps just to get air back into my lungs.
@@ -586,6 +675,13 @@ const byDateDesc = (a: BlogPost, b: BlogPost) =>
   new Date(b.date).getTime() - new Date(a.date).getTime();
 
 export const allPosts = [...posts, ...techPosts, ...culturePosts].sort(byDateDesc);
+
+// Every location of every post, oldest first, for the home page map.
+export const mapPins = [...allPosts]
+  .reverse()
+  .flatMap(({ slug, title, locations }) =>
+    (locations ?? []).map((location) => ({ ...location, slug, title }))
+  );
 
 export const sortedPosts = [...posts].sort(byDateDesc);
 export const sortedTechPosts = [...techPosts].sort(byDateDesc);
