@@ -9,6 +9,10 @@ import robotnature from "@/assets/RobotNature.jpg";
 import gurdum from "@/assets/Gurdum.jpeg";
 import bolpur from "@/assets/Bolpur.jpg";
 import bolpurPuja from "@/assets/BolpurPuja.jpg";
+import teesta from "@/assets/Teesta.jpg";
+import teestaDeal from "@/assets/TeestaDeal.jpg";
+import teestaRaft from "@/assets/TeestaRaft.jpg";
+import teestaSelfie from "@/assets/TeestaSelfie.jpg";
 
 export interface BlogPostLocation {
   name: string;
@@ -386,6 +390,103 @@ And you will return. Everyone does.`,
   I’ll see you soon, Adi Kailash. I’ll see you soon, Tungnath.
 
   Om Namah Shivaya.`,
+  },
+  {
+    slug: "teesta-rafting-seven-captains-and-one-torn-pair-of-pants",
+    image: teesta,
+    category: "Nature",
+    title: "Teesta: Seven Captains and One Torn Pair of Pants",
+    excerpt:
+      "The trip was over, the train was at night, and we had a few empty hours to kill. So seven of us, none of whom had ever been rafting, bargained our way onto the Teesta. I came back soaked, happy, and badly ventilated.",
+    date: "Dec 14, 2026",
+    readTime: "6 min read",
+    locations: [{ name: "Teesta River, Sikkim border", lat: 27.0901, lng: 88.4577 }],
+    authorNote: "— written in a different pair of pants.",
+    stamp: { place: "Teesta", date: "Apr 2026" },
+    photos: [
+      {
+        after: "The price started at 9,000",
+        src: teestaDeal,
+        alt: "A friend in sunglasses giving two thumbs up beside a jeep",
+        caption: "6,000. deal.",
+        width: 790,
+        height: 990,
+      },
+      {
+        after: "as far as I could tell, seven captains",
+        src: teestaRaft,
+        alt: "Friends in life jackets laughing and posing on a blue raft in the Teesta, with the raft master in yellow rowing at the back",
+        caption: "the one in yellow knew what he was doing",
+        width: 1100,
+        height: 758,
+      },
+      {
+        after: "The Teesta does not have just one mood",
+        src: teestaSelfie,
+        alt: "Selfie of the group in life jackets on the raft, making peace signs, with the river behind them",
+        caption: "mid-river, zero worries",
+        width: 1100,
+        height: 825,
+      },
+    ],
+    marginNotes: [
+      { on: "lost it completely", text: "(I know. I know.)" },
+      { on: "you would never have guessed it", text: "our finest hour, honestly" },
+      { on: "as far as I could tell, seven captains", text: "who was steering?" },
+      { on: "My god, it was cold", text: "TOES." },
+      { on: "My pants, however, did not make it", text: "rest in peace" },
+    ],
+    scorecard: [
+      { label: "Plans made", score: "0" },
+      { label: "Price", score: "9,000 down to 6,000" },
+      { label: "Captains", score: "7" },
+      { label: "Water", score: "toe-curling" },
+      { label: "Raft master", score: "undefeated" },
+      { label: "Pants", score: "did not survive" },
+    ],
+    content: `The trip was supposed to be over.
+
+  It was the last day of our Darjeeling trip, in April, and all we had left to do was come down to NJP and board our train. But the train was at night, and that left us with six to eight empty hours. Sensible people would have found somewhere to sit. We went and found a river.
+
+  Nobody had planned it. Rafting was not on a single person’s list. I like to think it was God’s plan, and we just happened to be free.
+
+  My ears were the first to object. They were popping so hard from the altitude that I thought my eardrums were going to leave without me. Not that anyone would have noticed. Sangram, Subham, me, everyone was hyped up, and Souvick was absolutely buzzing.
+
+  Then two Ninja 500s went cruising down the road, and Souvick and Sagnik lost it completely. I asked them what was so great about it. They said it might be common for me, but for them it was absolutely new. And that shut me up, in a good way. I am the same person who saw one Triumph Tiger in the fog in 2019 and never recovered. I had no right to ask that question.
+
+  Then came the most intense part of the day, which was not the river. It was the bargaining.
+
+  The price started at 9,000 for the seven of us. Then it was 8,000. Then it was 6,000. Not one of us had ever been rafting before, but you would never have guessed it from the way we negotiated.
+
+  With that battle won, we got back in the cars and drove upstream to where we would start. And there, for a moment, everything went quiet. The Teesta was right in front of us, with Sikkim on the other side. It was so peaceful that you could almost forget we had come there to jump on it and scream.
+
+  We picked the longer ride, the full one hour. None of us had done this before, and if we were going to do it, we were going to do it properly. Life jackets on. Lovely photos, obviously. And our driver turned out to be the hero of the day, because he had a GoPro. Just like that, we were vloggers.
+
+  And then we were on the water, and it was completely unreal.
+
+  There were seven of us on that raft and, as far as I could tell, seven captains. Everyone was laughing. Everyone was shouting. We had also arranged for a photographer to shoot us from vantage points along the way, so in between the laughing and the shouting, everyone was posing. Our raft master, the only real captain on board, had us switch positions so that everybody got their turn to enjoy it. I loved that.
+
+  The Teesta does not have just one mood. In some places it was violent, and in some places it was so calm you could finally look around and take in the view. You had to be on your toes the whole time. The waves were real, the depth was real, and somewhere in the middle of it I realised I was not thinking about anything else at all.
+
+  Then, on the last stretch, the raft master asked if anyone wanted to take a dip in the river.
+
+  Seven captains, and suddenly nobody was in charge.
+
+  So I went first. No plan, completely random. How many times in your life does somebody offer you the Teesta? I took one lunge and I was in.
+
+  My god, it was cold. Toes-curling-up cold. Sangram and Prastab saw me in there and, for reasons I respect deeply, decided to join. So there we were, the three of us, holding on to the raft for our lives and somehow also just chilling. Sagnik was making videos of the whole thing, so there is evidence.
+
+  Getting in was my decision. Getting out was the raft master’s.
+
+  I am 94 kilos. Please keep that number in mind. He took hold of my shoulders and yanked me back up onto that raft as if I were somebody’s wet towel. I still don’t understand the physics of it. I have never been so impressed and so humbled in the same second.
+
+  My pants, however, did not make it. There was a hole in them. A big one. Everybody saw it, everybody laughed, and I laughed right along with them, because there is no dignified way to stand next to your friends with that much ventilation.
+
+  We ended it with photos, the whole group together with the raft master, grinning like we had won something.
+
+  I keep thinking about how easily it might not have happened. If the train had been earlier. If one person had said they were tired. All we were supposed to do that day was wait. And instead, one of the loveliest parts of the whole trip was hiding in the gap before a night train.
+
+  I had gone to Darjeeling for the mountains. The river was a gift, and we got it for 3,000 less.`,
   },
   {
     slug: "bolpur-shantiniketan-cold-noodles-and-a-full-heart",

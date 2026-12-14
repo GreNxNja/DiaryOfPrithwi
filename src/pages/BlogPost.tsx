@@ -141,7 +141,9 @@ const BlogPost = () => {
                         width={photo.width}
                         height={photo.height}
                         taped
-                        className="mx-auto my-12 w-64 rotate-2 sm:w-72"
+                        className={`mx-auto my-12 ${i % 2 ? "-rotate-2" : "rotate-2"} ${
+                          photo.width > photo.height ? "w-full max-w-md" : "w-64 sm:w-72"
+                        }`}
                       />
                     )}
                   </div>
