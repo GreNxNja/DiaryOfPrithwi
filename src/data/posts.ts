@@ -62,7 +62,7 @@ export const posts: BlogPost[] = [
   {
     slug: "kashi-vishwanath-where-divinity-meets-the-dust",
     image: kashi,
-    category: "Travel",
+    category: "Culture",
     title: "Kashi Vishwanath: Where Divinity Meets the Dust",
     excerpt:
       "There are places on this earth that don't just move you — they unmake you, quietly, and put you back together differently. Varanasi is one of them. Kashi Vishwanath is its beating heart.",
@@ -108,7 +108,7 @@ And you will return. Everyone does.`,
   {
     slug: "amritsar-golden-temple-positivity-prasad-and-royal-punjab",
     image: amritsar, // Replace with actual Amritsar/Golden Temple image when available
-    category: "Travel",
+    category: "Culture",
     title: "Amritsar: The Golden Glow That Pulls You In",
     excerpt:
       "Stepping into Amritsar feels like entering a living kingdom of warmth, equality, and divine sweetness. From my first awkward visit to the Golden Temple to the unforgettable malai lassi, this city leaves a royal imprint on your soul.",
@@ -297,7 +297,7 @@ And you will return. Everyone does.`,
   {
     slug: "dehradun-fog-mountains-and-the-birth-of-a-dream",
     image: dehradun, // Replace with actual Dehradun image import when available
-    category: "Travel",
+    category: "Nature",
     title:
       "Dehradun: Foggy Mountains, a Temple Prasad, and the Tiger That Changed Everything",
     excerpt:
@@ -344,7 +344,7 @@ And you will return. Everyone does.`,
   {
     slug: "adi-kailash-tungnath-shivas-call-misty-treks-and-quiet-fire",
     image: adikailash,
-    category: "Travel",
+    category: "Nature",
     title: "Adi Kailash & Tungnath: Shiva’s Quiet Call After All These Years",
     excerpt:
       "Years later, the call returns — not loud, not dramatic, but steady and undeniable. A journey to Adi Kailash and Tungnath, fueled by the calm, deep hype I felt trekking through Gurdum and Myanbhanjang. This is the kind of pull that fills you completely and still leaves you wanting more.",
@@ -433,6 +433,7 @@ And you will return. Everyone does.`,
       { on: "lost it completely", text: "(I know. I know.)" },
       { on: "you would never have guessed it", text: "our finest hour, honestly" },
       { on: "as far as I could tell, six captains", text: "who was steering?" },
+      { on: "Six captains, and suddenly nobody", text: "Lal, you missed this" },
       { on: "My god, it was cold", text: "TOES." },
       { on: "My pants, however, did not make it", text: "rest in peace" },
     ],
@@ -450,9 +451,9 @@ And you will return. Everyone does.`,
 
   Nobody had planned it. Rafting was not on a single person’s list. I like to think it was God’s plan, and we just happened to be free.
 
-  My ears were the first to object. They were popping so hard from the altitude that I thought my eardrums were going to leave without me. Not that anyone would have noticed. Sangram, Subham, me, everyone was hyped up, and Souvik was absolutely buzzing.
+  My ears were the first to object. They were popping so hard from the altitude that I thought my eardrums were going to leave without me. Not that anyone would have noticed. Sangram, Subham, me, everyone was hyped up, and Souvick was absolutely buzzing.
 
-  Then two Ninja 500s went cruising down the road, and Souvik and Sagnik lost it completely. I asked them what was so great about it. They said it might be common for me, but for them it was absolutely new. And that shut me up, in a good way. I am the same person who saw one Triumph Tiger in the fog in 2019 and never recovered. I had no right to ask that question.
+  Then two Ninja 500s went cruising down the road, and Souvick and Sagnik lost it completely. I asked them what was so great about it. They said it might be common for me, but for them it was absolutely new. And that shut me up, in a good way. I am the same person who saw one Triumph Tiger in the fog in 2019 and never recovered. I had no right to ask that question.
 
   Then came the most intense part of the day, which was not the river. It was the bargaining.
 
