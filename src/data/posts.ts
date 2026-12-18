@@ -13,6 +13,11 @@ import teesta from "@/assets/Teesta.jpg";
 import teestaDeal from "@/assets/TeestaDeal.jpg";
 import teestaRaft from "@/assets/TeestaRaft.jpg";
 import teestaSelfie from "@/assets/TeestaSelfie.jpg";
+import nepal from "@/assets/Nepal.jpg";
+import nepalGroup from "@/assets/NepalGroup.jpg";
+import nepalKitten from "@/assets/NepalKitten.jpg";
+import nepalSunglasses from "@/assets/NepalSunglasses.jpg";
+import nepalBench from "@/assets/NepalBench.jpg";
 
 export interface BlogPostLocation {
   name: string;
@@ -390,6 +395,114 @@ And you will return. Everyone does.`,
   I’ll see you soon, Adi Kailash. I’ll see you soon, Tungnath.
 
   Om Namah Shivaya.`,
+  },
+  {
+    slug: "nepal-thunder-fog-and-the-sunglasses-i-still-miss",
+    image: nepal,
+    category: "Travel",
+    title: "Nepal: Thunder, Fog, and the Sunglasses I Still Miss",
+    excerpt:
+      "We were supposed to trek from Manebhanjang to Sandakphu. We took a detour instead, and it became my first trip abroad: a monastery lost in fog, a thunderstorm that chased six of us down a hill, and a pair of sunglasses I still think about.",
+    date: "Dec 18, 2026",
+    readTime: "5 min read",
+    locations: [
+      { name: "Chitrey Monastery", lat: 26.9903, lng: 88.1121 },
+      { name: "Tumling, Nepal", lat: 27.0314, lng: 88.069 },
+      { name: "Meghma", lat: 27.0234, lng: 88.0835 },
+    ],
+    authorNote: "— written without sunglasses.",
+    stamp: { place: "Nepal", date: "Apr 2026" },
+    photos: [
+      {
+        after: "And that is how I took my first international trip",
+        src: nepalGroup,
+        alt: "Selfie of the six of us with backpacks on a railway platform, beside a red train",
+        caption: "the same six, before any of it",
+        width: 1100,
+        height: 825,
+      },
+      {
+        after: "There were prayer wheels up there",
+        src: nepalBench,
+        alt: "Four of us silhouetted under a tin-roofed shelter on a hilltop, swallowed by thick fog",
+        caption: "the banger. photo by Prastab",
+        width: 1100,
+        height: 619,
+      },
+      {
+        after: "I still remember you, my sunglasses",
+        src: nepalSunglasses,
+        alt: "My green-framed sunglasses resting on a marble table",
+        caption: "in loving memory",
+        width: 960,
+        height: 645,
+      },
+      {
+        after: "My favourite was a tiny kitten",
+        src: nepalKitten,
+        alt: "A small white and ginger kitten sitting on a wooden shelf",
+        caption: "the friend who owned the place",
+        width: 619,
+        height: 583,
+      },
+    ],
+    marginNotes: [
+      { on: "for once we planned it properly", text: "yes, we can plan" },
+      { on: "To this day, nobody knows whose number", text: "whose number IS it" },
+      { on: "For the longest time I couldn’t remember", text: "(it’s Chitrey. I checked.)" },
+      { on: "Somewhere in that hustle", text: "RIP" },
+      { on: "By the time I came back down it was fully drenched", text: "sorry, Rick da" },
+      { on: "My favourite was a tiny kitten", text: "best friend of the trip" },
+    ],
+    scorecard: [
+      { label: "Detours", score: "1, fully planned" },
+      { label: "Checkposts", score: "3" },
+      { label: "Jeep", score: "all noise, somehow enough" },
+      { label: "Sunglasses", score: "lost to the mountain" },
+      { label: "Rick da’s jacket", score: "drenched" },
+      { label: "New friends", score: "kittens, one dog" },
+    ],
+    content: `Gurdum was supposed to be the warm-up.
+
+  The original idea was simple. From Gurdum we would get to Manebhanjang and take the trekking route up to Sandakphu, the way most people do. But we had a better idea, and for once we planned it properly: a detour through the offbeat places, the ones nobody had put on any list.
+
+  And that is how I took my first international trip. Nepal. Same trip as Gurdum, same lot as the rafting: Sangram, Prastab, Sagnik, Souvick and Subham.
+
+  Getting in was its own adventure. There were three checkposts, and my god, the documents. Apparently seeing your face is not proof enough of who you are. Your whole identity has to be on paper, and preferably on more than one paper.
+
+  The first checkpost went fine, somehow, on a mix of broken Hindi, Bengali and a bit of the local language. I think the adrenaline was pumping harder than the lack of oxygen up there.
+
+  At the second and third, our driver was the only one who understood a word anyone was saying, so he turned into our translator, and his entire vocabulary was: “Aadhaar, Aadhaar, give your Aadhaar!” Subham, meanwhile, was cracking jokes the whole way through, and at one point he handed over a random phone number. To this day, nobody knows whose number it is.
+
+  About that driver. He was a cranky old uncle who drove an old jeep, something between a jeep and a Tata Sumo, that made far more noise than it had power. He kept hurrying us to the next spot before any place had a chance to sink in. I still don’t understand how that machine climbed the angles on the way to Sandakphu. But I will say this for him: the best part of the whole trip was the road he took us on, winding along the ridge through the clouds.
+
+  Our first stop was the monastery at Chitrey, wrapped in fog. For the longest time I couldn’t remember its name. In my head it has always been the thunder temple, and by the end of this you will understand why.
+
+  Our driver dropped us off and left, and the last ten or fifteen minutes up to the spot were on our own legs. The climb was no joke. But the weather was doing something I had never seen before. One moment the sky was completely clear. The next, we were standing inside the clouds, deep grey ones, and they were thundering. Not somewhere above us. Around us.
+
+  It was absolutely breathtaking, in both senses of the word. The view took my breath, and the climb took whatever was left.
+
+  There were prayer wheels up there, and we spun them. I was busy clicking photos of everything. And Prastab, without any fuss, clicked an absolute banger.
+
+  Then came the surprise. Rain, with the thunder for company.
+
+  We ran. Properly ran, for our lives. I had grown my hair out by then, and it was all over my face, so I was running half blind through the fog and the rain.
+
+  Somewhere in that hustle, I lost my sunglasses.
+
+  We all got completely soaked. And then I went back out into it, all the way up again, to look for them. In Rick da’s jacket. Rick da is like a big brother to me, and he had lent me that jacket for the trip. By the time I came back down it was fully drenched, and I still didn’t have my sunglasses.
+
+  I still remember you, my sunglasses. Wherever you are now, I hope the view is good.
+
+  Nonetheless, the mountain made it up to me. From Chitrey to Tumling to Meghma, the route from Manebhanjang towards Sandakphu was full of rhododendrons, with white flowers everywhere in between, as if someone had decorated the whole ridge just before we arrived.
+
+  Food up there was raw Wai Wai, straight out of the packet, and tea. After a day like that, it was a feast.
+
+  And all along the way, we made friends. Kittens, mostly, and one dog. My favourite was a tiny kitten who sat on a shelf like it owned the place.
+
+  You would think a first trip abroad would come with an airport and a boarding pass. Mine came with three checkposts, a jeep that was mostly noise, a thunderstorm, and five friends running through the rain beside me.
+
+  I lost a pair of sunglasses up there. I think I came out ahead. Rick da’s jacket might disagree.`,
   },
   {
     slug: "teesta-rafting-six-captains-and-one-torn-pair-of-pants",
