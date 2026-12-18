@@ -438,7 +438,7 @@ And you will return. Everyone does.`,
         height: 645,
       },
       {
-        after: "My favourite was a tiny kitten",
+        after: "My favourite was a tiny white and ginger kitten",
         src: nepalKitten,
         alt: "A small white and ginger kitten sitting on a wooden shelf",
         caption: "the friend who owned the place",
@@ -452,7 +452,7 @@ And you will return. Everyone does.`,
       { on: "For the longest time I couldn’t remember", text: "(it’s Chitrey. I checked.)" },
       { on: "Somewhere in that hustle", text: "RIP" },
       { on: "By the time I came back down it was fully drenched", text: "sorry, Rick da" },
-      { on: "My favourite was a tiny kitten", text: "best friend of the trip" },
+      { on: "My favourite was a tiny white and ginger kitten", text: "best friend of the trip" },
     ],
     scorecard: [
       { label: "Detours", score: "1, fully planned" },
@@ -476,13 +476,17 @@ And you will return. Everyone does.`,
 
   About that driver. He was a cranky old uncle who drove an old jeep, something between a jeep and a Tata Sumo, that made far more noise than it had power. He kept hurrying us to the next spot before any place had a chance to sink in. I still don’t understand how that machine climbed the angles on the way to Sandakphu. But I will say this for him: the best part of the whole trip was the road he took us on, winding along the ridge through the clouds.
 
+  It was a thin grey ribbon laid along the top of the ridge, barely wider than the jeep, with forest falling away on one side. Clouds poured over the hills like they were spilling from somewhere higher up, and the slopes below went from green to grey to gone. Every bend opened up a new valley, and half the time the cloud closed it again before we had finished looking.
+
   Our first stop was the monastery at Chitrey, wrapped in fog. For the longest time I couldn’t remember its name. In my head it has always been the thunder temple, and by the end of this you will understand why.
 
   Our driver dropped us off and left, and the last ten or fifteen minutes up to the spot were on our own legs. The climb was no joke. But the weather was doing something I had never seen before. One moment the sky was completely clear. The next, we were standing inside the clouds, deep grey ones, and they were thundering. Not somewhere above us. Around us.
 
   It was absolutely breathtaking, in both senses of the word. The view took my breath, and the climb took whatever was left.
 
-  There were prayer wheels up there, and we spun them. I was busy clicking photos of everything. And Prastab, without any fuss, clicked an absolute banger.
+  Chitrey came out of the fog one piece at a time. First a row of white stupas, lined up as if they were waiting for someone. Then prayer flags, whipping in the wind, their colours washed pale by the cloud. Then a long mani wall painted with big, bright letters. And then, above all of it, a huge statue with its hands folded, sitting perfectly calm in the middle of the weather.
+
+  There were prayer wheels up there too, big golden ones, standing against a wall painted with rows and rows of Buddhas. We spun them. I was busy clicking photos of everything. And Prastab, without any fuss, clicked an absolute banger.
 
   Then came the surprise. Rain, with the thunder for company.
 
@@ -494,11 +498,11 @@ And you will return. Everyone does.`,
 
   I still remember you, my sunglasses. Wherever you are now, I hope the view is good.
 
-  Nonetheless, the mountain made it up to me. From Chitrey to Tumling to Meghma, the route from Manebhanjang towards Sandakphu was full of rhododendrons, with white flowers everywhere in between, as if someone had decorated the whole ridge just before we arrived.
+  Nonetheless, the mountain made it up to me. From Chitrey to Tumling to Meghma, the route from Manebhanjang towards Sandakphu was full of rhododendrons, bright against all that grey, with white flowers everywhere in between, as if someone had decorated the whole ridge just before we arrived.
 
-  Food up there was raw Wai Wai, straight out of the packet, and tea. After a day like that, it was a feast.
+  Food up there was raw Wai Wai, crunched straight out of the packet, and tea. After a day like that, it was a feast.
 
-  And all along the way, we made friends. Kittens, mostly, and one dog. My favourite was a tiny kitten who sat on a shelf like it owned the place.
+  And all along the way, we made friends. Kittens, mostly, and one dog. My favourite was a tiny white and ginger kitten who sat on a wooden shelf, between a steel flask and a pile of packets, like it owned the place.
 
   You would think a first trip abroad would come with an airport and a boarding pass. Mine came with three checkposts, a jeep that was mostly noise, a thunderstorm, and five friends running through the rain beside me.
 
