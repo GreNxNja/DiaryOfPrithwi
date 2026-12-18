@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@300;400;500;600&family=Homemade+Apple&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@300;400;500;600&family=Literata:opsz,wght@7..72,400;7..72,500&family=Homemade+Apple&display=swap');
 /* Only the letters in the signature are downloaded. Change `text` if the name changes. */
 @import url('https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&text=Prithwijit&display=swap');
 
@@ -49,6 +49,7 @@
 
     --font-heading: 'Playfair Display', Georgia, serif;
     --font-body: 'Source Sans 3', system-ui, sans-serif;
+    --font-reading: 'Literata', Georgia, serif;
     --font-hand: 'Homemade Apple', 'Segoe Script', cursive;
     --font-signature: 'Monsieur La Doulaise', 'Segoe Script', cursive;
   }

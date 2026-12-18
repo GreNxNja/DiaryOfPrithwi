@@ -122,7 +122,7 @@ const BlogPost = () => {
 
                 return (
                   <div key={i} className="relative mb-6">
-                    <p className="font-body text-lg leading-[1.8] text-foreground/85">
+                    <p className="font-reading text-[1.1rem] leading-[1.85] text-foreground/85">
                       {paragraph}
                     </p>
                     {note && (

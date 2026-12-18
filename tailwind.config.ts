@@ -20,6 +20,7 @@ export default {
       fontFamily: {
         heading: ["var(--font-heading)"],
         body: ["var(--font-body)"],
+        reading: ["var(--font-reading)"],
         hand: ["var(--font-hand)"],
         signature: ["var(--font-signature)"],
       },
